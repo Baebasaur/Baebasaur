@@ -44,7 +44,7 @@ Most of my projects start the same way: I run into something that doesn't have a
 
 <p align="center">
   <a href="https://baebasaur.github.io/Trackboard/"><img src="assets/card-trackboard.svg" width="49%" alt="TrackBoard: Blackboard shows what's due but can't mark work as finished. TrackBoard turns your due dates into a checklist."></a>
-  <img src="assets/card-tail-fin.svg" width="49%" alt="~/tail -fin: a daily threat-intelligence terminal (in progress)">
+  <img src="assets/card-tail-fin.svg" width="49%" alt="~/tail -fin: an aesthetic, live threat-intel terminal">
   <img src="assets/card-loofah.svg" width="49%" alt="loof.ah: a self-audit for reducing your own online exposure (in progress)">
 </p>
 
