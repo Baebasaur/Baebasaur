@@ -36,7 +36,9 @@ Most of my projects start the same way: I run into something that doesn't have a
   <a href="https://github.com/Baebasaur/tail-fin"><img src="https://raw.githubusercontent.com/Baebasaur/tail-fin/main/tail-fin.svg" width="100%" alt="~/tail -fin: threat activity from the past 24 hours"></a>
 </div>
 
-<br>
+<div align="center">
+  <img src="assets/divider-pads.svg" width="320" alt="">
+</div>
 
 <img src="assets/h-projects.svg" alt="projects">
 
@@ -45,10 +47,6 @@ Most of my projects start the same way: I run into something that doesn't have a
   <img src="assets/card-tail-fin.svg" width="49%" alt="~/tail -fin: a daily threat-intelligence terminal (in progress)">
   <img src="assets/card-loofah.svg" width="49%" alt="loof.ah: a self-audit for reducing your own online exposure (in progress)">
 </p>
-
-<div align="center">
-  <img src="assets/divider-pads.svg" width="320" alt="">
-</div>
 
 <br>
 
